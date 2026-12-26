@@ -8,4 +8,4 @@ While making this I practiced do-while loops, if else statements, random numbers
 
 To run it, compile the file with g++ guessing_v1.cpp -o guess and then run ./guess
 
-I am planning to add a play again option in version 2.
+Version 2 adds a play again option, so you can keep playing without restarting the program. Run it with g++ guessing_v2.cpp -o guess and then ./guess
